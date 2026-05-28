@@ -1,16 +1,16 @@
 ## Hi there 👋
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Maram%20Maruthi%20Chethan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%7C%20Shipping%20Real%20Systems&descAlignY=58&descColor=a78bfa" />
-
-</div>
 
 <div align="center">
+
+<!-- Typing SVG from readme-typing-svg — reliable, GitHub-native CDN cached -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Maram+Maruthi+Chethan;AI+%26+ML+Engineer;Shipping+Real+Systems%2C+Not+Just+Coursework" alt="Typing SVG" />
+
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/maram-maruthi-chethan-2847a434b)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MaramMaruthiChethan)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maruthichethan9@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/MaramMaruthiChethan/)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 ## 👋 About Me
 
-> **Final-year B.Tech (AI & ML) student at Mallareddy College of Engineering & Technology (CGPA: 8.6)**
+> **Final-year B.Tech (AI & ML) @ Mallareddy College of Engineering & Technology — CGPA: 8.6**
 > Building production AI systems — not just coursework projects.
 
 - 🔭 Currently working on **AI-powered full-stack applications**
@@ -93,8 +93,15 @@ A natural language query console for government datasets across 3 departments (A
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=MaramMaruthiChethan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaramMaruthiChethan&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=MaramMaruthiChethan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
+&nbsp;&nbsp;
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaramMaruthiChethan&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MaramMaruthiChethan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -124,20 +131,8 @@ A natural language query console for government datasets across 3 departments (A
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" />
+![Visitor Count](https://komarev.com/ghpvc/?username=MaramMaruthiChethan&color=a78bfa&style=flat-square&label=Profile+Views)
+
+*"Ship real systems. Learn in public. Build what matters."*
 
 </div>
-<!--
-**MaramMaruthiChethan/MaramMaruthiChethan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
